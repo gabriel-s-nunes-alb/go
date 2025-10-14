@@ -35,6 +35,7 @@ var archInits = map[string]func(*ssagen.ArchInfo){
 	"mipsle":   mips.Init,
 	"mips64":   mips64.Init,
 	"mips64le": mips64.Init,
+	"ppc":      ppc64.Init,
 	"ppc64":    ppc64.Init,
 	"ppc64le":  ppc64.Init,
 	"riscv64":  riscv64.Init,

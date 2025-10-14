@@ -1787,6 +1787,7 @@ var cgoEnabled = map[string]bool{
 	"linux/loong64":   true,
 	"linux/ppc64":     false,
 	"linux/ppc64le":   true,
+	"linux/ppc":       true,
 	"linux/mips":      true,
 	"linux/mipsle":    true,
 	"linux/mips64":    true,

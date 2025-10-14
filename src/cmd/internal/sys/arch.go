@@ -20,6 +20,7 @@ const (
 	Loong64 = goarch.LOONG64
 	MIPS    = goarch.MIPS
 	MIPS64  = goarch.MIPS64
+	PPC32   = goarch.PPC32
 	PPC64   = goarch.PPC64
 	RISCV64 = goarch.RISCV64
 	S390X   = goarch.S390X
@@ -202,6 +203,19 @@ var ArchMIPS64LE = &Arch{
 	FixedFrameSize: 8, // LR
 }
 
+var ArchPPC = &Arch{
+	Name:           "ppc",
+	Family:         PPC32,
+	ByteOrder:      binary.BigEndian,
+	PtrSize:        4,
+	RegSize:        4,
+	MinLC:          4,
+	Alignment:      4,
+	CanMergeLoads:  false,
+	HasLR:          true,
+	FixedFrameSize: 4, // LR
+}
+
 var ArchPPC64 = &Arch{
 	Name:          "ppc64",
 	Family:        PPC64,
@@ -279,6 +293,7 @@ var Archs = [...]*Arch{
 	ArchMIPSLE,
 	ArchMIPS64,
 	ArchMIPS64LE,
+	ArchPPC,
 	ArchPPC64,
 	ArchPPC64LE,
 	ArchRISCV64,
