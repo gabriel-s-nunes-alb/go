@@ -100,6 +100,14 @@ var MIPS64X struct {
 	_      CacheLinePad
 }
 
+// For ppc32, basic POWER architecture support
+// The struct is padded to avoid false sharing.
+var PPC32 struct {
+	_       CacheLinePad
+	IsPOWER bool // Basic POWER architecture support
+	_       CacheLinePad
+}
+
 // For ppc64(le), it is safe to check only for ISA level starting on ISA v3.00,
 // since there are no optional categories. There are some exceptions that also
 // require kernel support to work (darn, scv), so there are feature bits for
@@ -159,6 +167,7 @@ var RISCV64 struct {
 //go:linkname ARM64
 //go:linkname Loong64
 //go:linkname MIPS64X
+//go:linkname PPC32
 //go:linkname PPC64
 //go:linkname S390X
 //go:linkname RISCV64
