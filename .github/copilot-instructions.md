@@ -16,7 +16,7 @@ This repository contains the source code for the Go programming language impleme
 ### Go Code Style
 
 1. **Follow established Go conventions:**
-   - Use gofmt formatting (2-space indentation, no tabs except where required)
+   - Use gofmt formatting (tab indentation, as enforced by gofmt)
    - Use meaningful, descriptive names
    - Keep functions focused and reasonably sized
    - Write clear, concise comments
